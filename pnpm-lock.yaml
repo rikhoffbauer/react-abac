@@ -63,8 +63,8 @@ importers:
         specifier: 4.3.2
         version: 4.3.2(@types/node@24.19.4)(typescript@5.9.3)
       cz-conventional-changelog:
-        specifier: 3.3.0
-        version: 3.3.0(typescript@5.9.3)
+        specifier: 5.0.1
+        version: 5.0.1(@types/node@24.19.4)(typescript@5.9.3)
       eslint:
         specifier: 10.16.0
         version: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -1763,6 +1763,10 @@ packages:
   cz-conventional-changelog@3.3.0:
     resolution: {integrity: sha512-U466fIzU5U22eES5lTNiNbZ+d8dfcHcssH4o7QsdWaCcRs/feIPCxKYSWkYBNs5mny7MvEfwpTLWjvbm94hecw==}
     engines: {node: '>= 10'}
+
+  cz-conventional-changelog@5.0.1:
+    resolution: {integrity: sha512-SNKw1+XSgXbi4OsTldjzkB56vto2PTc0pynGkk3GQhdFxyafQe0WasxEcIBRRldN9FbWpfJMp27K+VB3WGHvqg==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
 
   data-urls@5.0.0:
     resolution: {integrity: sha512-ZYP5VBHshaDAiVZxjbRVcFJpc+4xGgT0bK3vzy1HLN8jTO975HEbuYzZJcHoQEY5K1a0z8YayJkyVETa08eNTg==}
@@ -5731,6 +5735,17 @@ snapshots:
     optionalDependencies:
       '@commitlint/load': 21.3.0(typescript@5.9.3)
     transitivePeerDependencies:
+      - typescript
+
+  cz-conventional-changelog@5.0.1(@types/node@24.19.4)(typescript@5.9.3):
+    dependencies:
+      commitizen: 4.3.2(@types/node@24.19.4)(typescript@5.9.3)
+      conventional-commit-types: 3.0.0
+      word-wrap: 1.2.5
+    optionalDependencies:
+      '@commitlint/load': 21.3.0(typescript@5.9.3)
+    transitivePeerDependencies:
+      - '@types/node'
       - typescript
 
   data-urls@5.0.0:
