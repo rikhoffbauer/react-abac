@@ -1,6 +1,6 @@
 {
     "name": "react-abac",
-    "version": "0.1.679",
+    "version": "0.1.680",
     "description": "Attribute Based Access Control and Role Based Access Control for React",
     "keywords": [
         "abac",
@@ -165,7 +165,7 @@
         "@types/react-dom": "19.3.0",
         "@typescript-eslint/eslint-plugin": "8.74.0",
         "@typescript-eslint/parser": "8.74.0",
-        "commitizen": "4.3.2",
+        "commitizen": "5.1.0",
         "cz-conventional-changelog": "3.3.0",
         "eslint": "10.16.0",
         "eslint-config-prettier": "10.1.9",
