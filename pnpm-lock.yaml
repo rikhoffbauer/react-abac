@@ -60,8 +60,8 @@ importers:
         specifier: 8.75.0
         version: 8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       commitizen:
-        specifier: 4.3.2
-        version: 4.3.2(@types/node@24.19.4)(typescript@5.9.3)
+        specifier: 6.0.0
+        version: 6.0.0(@types/node@24.19.4)
       cz-conventional-changelog:
         specifier: 3.3.0
         version: 3.3.0(typescript@5.9.3)
@@ -341,6 +341,10 @@ packages:
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
     engines: {node: '>=0.1.90'}
+
+  '@commitizen/config@1.0.1':
+    resolution: {integrity: sha512-nkXmq73uBNg/PJ7PNVNUZmNIhOWgPYPxxt2QZug57hjGwLU92t169eW87cG5hPtYnJVOhBW4O/aKy05PkCFYHQ==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
 
   '@commitlint/cli@21.3.0':
     resolution: {integrity: sha512-64hJOwbVJJHG22QtHtJyyvksh9cvNN8fS6LhazEayjaR0vY20uug9RL5wMqyA7FV5sqfXC5PunyPMsxHqATRPA==}
@@ -1667,6 +1671,11 @@ packages:
   commitizen@4.3.2:
     resolution: {integrity: sha512-1Zs37z9JPvAcuTSSricZZwBhOPVNNxJouuY4yDEt+eD70EoxT2TU9kViG8CuB/PmVg2G4XsAGQiK4YCst97aDQ==}
     engines: {node: '>= 18'}
+    hasBin: true
+
+  commitizen@6.0.0:
+    resolution: {integrity: sha512-C0bxR+WmbXfWXVLrSsRPrGiG9u/VB4srQQIl50LSitBtO2pWyLbfDv6Gi030/DXCnQ/ZGZ4GtGCdSmblUhkRMQ==}
+    engines: {node: ^22.23.5 || ^24.22.3 || >=26.13.1}
     hasBin: true
 
   commondir@1.0.1:
@@ -3557,6 +3566,10 @@ packages:
     resolution: {integrity: sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==}
     engines: {node: '>=8'}
 
+  strip-json-comments@5.1.0:
+    resolution: {integrity: sha512-ErcwpJBYr8EfX/Br7JauOIGXoRE92w0hVtuS9j92UFgbATxA+WRSIZksSUDzEeItfWB/0QCEprTZT55RSINUHQ==}
+    engines: {node: '>=22'}
+
   super-regex@1.1.0:
     resolution: {integrity: sha512-WHkws2ZflZe41zj6AolvvmaTrWds/VuyeYr9iPVv/oQeaIoVxMKaushfFWpOGDT+GuBrM/sVqF8KUCYQlSSTdQ==}
     engines: {node: '>=18'}
@@ -4214,6 +4227,10 @@ snapshots:
 
   '@colors/colors@1.5.0':
     optional: true
+
+  '@commitizen/config@1.0.1':
+    dependencies:
+      strip-json-comments: 5.1.0
 
   '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@5.9.3)':
     dependencies:
@@ -5628,6 +5645,18 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
       - typescript
+
+  commitizen@6.0.0(@types/node@24.19.4):
+    dependencies:
+      '@commitizen/config': 1.0.1
+      cachedir: 2.4.0
+      dedent: 1.7.2
+      detect-indent: 7.0.2
+      inquirer: 8.2.7(@types/node@24.19.4)
+      minimist: 1.2.8
+    transitivePeerDependencies:
+      - '@types/node'
+      - babel-plugin-macros
 
   commondir@1.0.1: {}
 
@@ -7681,6 +7710,8 @@ snapshots:
   strip-json-comments@2.0.1: {}
 
   strip-json-comments@3.1.1: {}
+
+  strip-json-comments@5.1.0: {}
 
   super-regex@1.1.0:
     dependencies:
