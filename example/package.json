@@ -1,12 +1,12 @@
 {
     "name": "react-abac-example",
-    "version": "0.1.615",
+    "version": "0.1.616",
     "private": true,
     "homepage": ".",
     "dependencies": {
         "@types/jest": "30.0.0",
         "@types/node": "24.19.5",
-        "@types/react": "19.3.3",
+        "@types/react": "19.3.4",
         "@types/react-dom": "19.3.0",
         "@types/react-syntax-highlighter": "15.5.13",
         "react": "19.3.1",
